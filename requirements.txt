@@ -1,0 +1,22 @@
+# ProdOps Command Center — Python Dependencies
+# Install: pip install -r requirements.txt
+
+# ── Core ──────────────────────────────────────────────────────────────────────
+anthropic>=0.34.0           # Claude API: Vision, RCA synthesis, QnA
+openai>=1.40.0              # text-embedding-3-small (skip if using memory backend)
+python-dotenv>=1.0.0
+requests>=2.32.0
+pydantic>=2.0.0
+
+# ── API Server ────────────────────────────────────────────────────────────────
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+
+# ── Vector Stores (install only what you need) ────────────────────────────────
+# pinecone-client>=4.0.0   # Uncomment for Pinecone
+# psycopg2-binary>=2.9.0   # Uncomment for pgvector
+# pgvector>=0.3.0           # Uncomment for pgvector
+
+# ── Testing ───────────────────────────────────────────────────────────────────
+pytest>=8.0.0
+httpx>=0.27.0
